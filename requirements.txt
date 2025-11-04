@@ -1,0 +1,11 @@
+# Core runtime dependencies
+numpy>=1.23
+Pillow>=9.5
+transformers>=4.40
+torch>=2.1
+faiss-cpu>=1.7.4
+
+# Testing
+pytest>=7.4
+
+
